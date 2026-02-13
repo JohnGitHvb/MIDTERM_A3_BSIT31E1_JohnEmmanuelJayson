@@ -1,0 +1,94 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "2",
+      "text": "First, solve the problem. Then, write the code.",
+      "author": "John Johnson",
+      "category": "sweet"
+    },
+    {
+      "id": "3",
+      "text": "Experience is the name everyone gives to their mistakes.",
+      "author": "Oscar Wilde",
+      "category": "dark"
+    },
+    {
+      "id": "4",
+      "text": "In order to be irreplaceable, one must always be different.",
+      "author": "Coco Chanel",
+      "category": "sweet"
+    },
+    {
+      "id": "5",
+      "text": "Java is to JavaScript what car is to Carpet.",
+      "author": "Chris Heilmann",
+      "category": "funny"
+    },
+    {
+      "id": "6",
+      "text": "Debugging: where patience meets persistence.",
+      "author": "Anonymous",
+      "category": "funny"
+    },
+    {
+      "id": "7",
+      "text": "Writing one true line beats ten dusty drafts.",
+      "author": "Author Unknown",
+      "category": "sweet"
+    },
+    {
+      "id": "8",
+      "text": "Mistakes are lessons with rough edges.",
+      "author": "Unknown",
+      "category": "dark"
+    },
+    {
+      "id": "9",
+      "text": "Normal is overrated; be memorably kind.",
+      "author": "Alex Ray",
+      "category": "sweet"
+    },
+    {
+      "id": "10",
+      "text": "A smile is a small rebellion against the day.",
+      "author": "Lina Mar",
+      "category": "sweet"
+    },
+    {
+      "id": "11",
+      "text": "Sarcasm is the brain's second language.",
+      "author": "R. Cole",
+      "category": "sarcastic"
+    },
+    {
+      "id": "12",
+      "text": "Every algorithm has its mood swings.",
+      "author": "Dev Note",
+      "category": "funny"
+    },
+    {
+      "id": "13",
+      "text": "Silence often speaks the loudest errors.",
+      "author": "M. Quinn",
+      "category": "dark"
+    },
+    {
+      "id": "14",
+      "text": "Collect moments, not approvals.",
+      "author": "Nia Hart",
+      "category": "sweet"
+    },
+    {
+      "id": "15",
+      "text": "If at first you don't succeed, redefine success.",
+      "author": "Pat Vale",
+      "category": "sarcastic"
+    }
+  ]
+}
